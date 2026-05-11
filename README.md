@@ -1,1 +1,1 @@
-# how-to-train-your-llm
+# How to train your ~~Drago~~ LLM
